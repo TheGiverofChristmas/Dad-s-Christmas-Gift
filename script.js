@@ -80,8 +80,8 @@
       const input = document.getElementById("answer");
       const feedback = document.getElementById("feedback");
       const guess = input.value.trim().toUpperCase().replace(/\s+/g, " ");
-      const answer = form.dataset.answer;
-      if (guess === answer) {
+      const answers = (form.dataset.answers || form.dataset.answer).split("|").map(answer => answer.trim().toUpperCase().replace(/\s+/g, " "));
+      if (answers.includes(guess)) {
         step = Math.max(step, clueIndex + 1);
         started = true;
         store();
