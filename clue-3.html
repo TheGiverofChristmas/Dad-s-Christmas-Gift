@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d20">
+  <title>Clue 3 — Vice City Case File</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="clue-3">
+  <div class="scene" aria-hidden="true"><div class="sun"></div><div class="skyline"></div></div>
+  <div class="wrap">
+    <header><a class="brand" href="index.html"><span class="brand-mark">VI</span><span class="brand-name">Vice City<br>Case Files</span></a><div class="case-tag">Confidential // Eyes only</div></header>
+    <main>
+      <section class="case-card">
+        <div class="card-top"><span class="case-label">Case file // evidence 03</span><span class="case-number">03 / 05</span></div>
+        <div class="progress"><button class="progress-button" type="button" data-clue="1">01</button><button class="progress-button" type="button" data-clue="2">02</button><button class="progress-button" type="button" data-clue="3">03</button><button class="progress-button" type="button" data-clue="4">04</button><button class="progress-button" type="button" data-clue="5">05</button></div>
+        <h2>Two names, one total</h2>
+        <p class="riddle">Meet Lucia and Jason. Count every letter in both first names, then write the total as a word.</p>
+        <form class="answer-form" id="answer-form" data-answer="TEN"><label class="sr-only" for="answer">Your answer</label><input id="answer" name="answer" type="text" autocomplete="off" autocapitalize="characters" placeholder="Enter your answer" required><button class="button" type="submit">Unlock next clue</button></form>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+        <button class="text-button" type="button" data-hint-toggle>Need a hint?</button>
+        <p class="hint" data-hint hidden>Lucia has five letters. Jason has five too.</p>
+        <p class="locked-note">Clue 3 of 5 // The rest of the evidence is sealed.</p>
+      </section>
+    </main>
+    <footer><span>VICE CITY // PRIVATE INVESTIGATION</span><span>Some surprises are worth the wait.</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
