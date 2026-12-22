@@ -85,11 +85,33 @@
         step = Math.max(step, clueIndex + 1);
         started = true;
         store();
-        if (clueIndex + 1 < cluePages.length) {
-          window.location.href = cluePages[clueIndex + 1];
-        } else {
-          window.location.href = "final.html";
-        }
+        const nextPage = clueIndex + 1 < cluePages.length ? cluePages[clueIndex + 1] : "final.html";
+        const completionDialog = document.createElement("dialog");
+        completionDialog.className = "success-dialog";
+        completionDialog.setAttribute("aria-labelledby", "completion-title");
+        completionDialog.setAttribute("aria-describedby", "completion-message");
+
+        const title = document.createElement("h2");
+        title.id = "completion-title";
+        title.textContent = clueIndex + 1 < cluePages.length ? "Clue solved!" : "Case closed!";
+
+        const message = document.createElement("p");
+        message.id = "completion-message";
+        message.textContent = clueIndex + 1 < cluePages.length
+          ? "Correct. You’ve uncovered the next piece of the case."
+          : "Correct. You’ve solved every clue. The surprise is ready.";
+
+        const proceed = document.createElement("button");
+        proceed.className = "button";
+        proceed.type = "button";
+        proceed.textContent = clueIndex + 1 < cluePages.length ? "Proceed to next clue" : "Reveal the surprise";
+        proceed.addEventListener("click", () => {
+          window.location.href = nextPage;
+        });
+
+        completionDialog.append(title, message, proceed);
+        document.body.append(completionDialog);
+        completionDialog.showModal();
       } else {
         feedback.textContent = "Not quite. Look over the evidence and give it another shot.";
         input.focus();

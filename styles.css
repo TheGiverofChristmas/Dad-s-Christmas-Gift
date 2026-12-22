@@ -78,6 +78,11 @@ h2 { margin: 0 0 14px; font-size: clamp(1.7rem, 5vw, 2.5rem); letter-spacing: -.
 .text-button { padding: 8px 0; border: 0; color: var(--cyan); background: transparent; font-size: .88rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .hint { margin: 12px 0 0; color: var(--gold); font-size: .92rem; line-height: 1.55; }
 .feedback { min-height: 25px; margin: 12px 0 0; color: var(--pink); font-size: .9rem; font-weight: 700; }
+.success-dialog { width: min(440px, calc(100% - 32px)); padding: 30px; border: 1px solid var(--pink); border-radius: 14px; color: var(--paper); background: #171326; box-shadow: 0 25px 90px #070610cc; }
+.success-dialog::backdrop { background: #090817c9; backdrop-filter: blur(5px); }
+.success-dialog h2 { margin-bottom: 10px; color: var(--gold); }
+.success-dialog p { margin: 0 0 22px; color: #ded4e5; line-height: 1.65; }
+.success-dialog .button { width: 100%; }
 .locked-note { margin: 24px 0 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; line-height: 1.6; }
 .final-ticket { position: relative; margin-top: 24px; padding: 25px; border: 1px solid #ffd2818c; border-radius: 10px; background: linear-gradient(140deg,#ff63aa21,#ffd28116); text-align: center; }
 .ticket-stamp { display: inline-block; margin-bottom: 15px; padding: 7px 11px; border: 1px solid var(--gold); color: var(--gold); font-size: .67rem; font-weight: 900; letter-spacing: .19em; transform: rotate(-3deg); }
